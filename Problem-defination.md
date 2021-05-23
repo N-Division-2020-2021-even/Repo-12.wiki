@@ -33,7 +33,7 @@ It will be environment friendly, non-addictive and most of fun-to-play and the p
  3.On winning ,the user will be awarded with a coupon which can be used for shopping.
 
 ## Final Problem definition:
- Building a whack-a-mole machine for a shopping mall in Hubli, which will cost less than 4000, will require blocks, big-buttons, red dot matrix display and an arduino nano compatible board .It will be portable, difficulty level will  be chosen by the player and will be profitable and entertaining.
+ Building a whack-a-mole machine for a shopping mall in Hubli, which will cost less than 4000, will require blocks, big-buttons, red dot matrix display and an arduino nano compatible board .It will be portable, difficulty level will be chosen by the player and will be profitable and entertaining.
 It will be environment friendly, non-addictive and most of fun-to-play and the player can play it for 20 minutes. And it will be a single as well as a multiplayer game which will display ‘You win’ at the end and gift the player with a coupon which can be used for shopping.
 
 
