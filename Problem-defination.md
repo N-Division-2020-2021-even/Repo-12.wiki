@@ -9,4 +9,3 @@
 Building a whack-a-mole machine for a shopping mall in Hubli, which will cost less than 4000, will require blocks, big-buttons, red dot matrix display and an arduino nano compatible board. 
 
 # Identifying client’s Objectives: 
-
