@@ -1,4 +1,4 @@
-#Basic survey and requirement: 
+# Basic survey and requirement:
 |Sl.no|Observation from surveys.|Requirements|
 |-----|-------------------------|------------|
 |1.|Cost|Machine should be built within the budget, with a cost of less than 4000.|
