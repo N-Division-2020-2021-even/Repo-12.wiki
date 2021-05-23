@@ -20,7 +20,7 @@ It will be environment friendly, non-addictive and most of fun-to-play.
 
 # Identify constraints:
  1.It should cost within 4000.
- 2.The dimensions of the machine should be the same as cuboid
+ 2.The dimensions of the machine should be the same as cuboid.
  3.Time limit of the game should be 20 mins.
 
 ## Problem statement 1.3:
