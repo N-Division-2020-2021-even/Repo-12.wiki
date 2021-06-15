@@ -1,0 +1,1 @@
+Welcome to Whack a mole game machine!!!
